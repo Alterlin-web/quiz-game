@@ -5,7 +5,7 @@
   box-sizing: border-box;
 }
 body {
-  background: #94a890;
+  background: #e9eee7;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -15,7 +15,7 @@ body {
 }
 
 .container {
-  background-color: white;
+  background-color: #fffdf8;
   border-radius: 1rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   width: 100%;
@@ -36,18 +36,18 @@ body {
 
 /* START SCREEN */
 #start-screen h1 {
-  color: #ca750d;
+  color: #3f6650;
   margin-bottom: 20px;
   font-size: 2.5rem;
 }
 #start-screen p {
-  color: #666;
+  color: #5f6b62;
   margin-bottom: 30px;
   font-size: 1.1rem;
 }
 
 #question-text {
-  color: #333;
+  color: #29352d;
   font-size: 1.5rem;
   margin-bottom: 1rem;
   line-height: 1.4;
@@ -55,7 +55,7 @@ body {
 .quiz-info {
   display: flex;
   justify-content: space-between;
-  color: #666;
+  color: #5f6b62;
   margin-bottom: 10px;
 }
 .answers-container {
@@ -65,17 +65,17 @@ body {
   margin-bottom: 25px;
 }
 .answer-btn {
-  background-color: #f8f0e5;
-  color: #333;
-  border: 2px solid #eadbc8;
+  background-color: #f3f5ef;
+  color: #29352d;
+  border: 2px solid #dce4d8;
   border-radius: 10px;
   padding: 1rem;
   cursor: pointer;
   text-align: left;
 }
 .answer-btn:hover {
-  background-color: #eadbc8;
-  border-color: #dac0ae;
+  background-color: #e6ece2;
+  border-color: #cbd8ca;
   transition: all 0.3s ease;
 }
 .answer-btn.correct {
@@ -91,40 +91,40 @@ body {
 
 .progress-bar {
   height: 10px;
-  background-color: #f8f0e5;
+  background-color: #f3f5ef;
   border-radius: 5px;
   overflow: hidden;
   margin-top: 20px;
 }
 .progress {
   height: 100%;
-  background-color: #e86a33;
+  background-color: #52796f;
   width: 0%;
   transition: width 0.3s ease;
 }
 /* RESULT SCREEN */
 #result-screen h1 {
-  color: #e86a33;
+  color: #3f6650;
   margin-bottom: 30px;
 }
 .result-info {
-  background-color: #f8f0e5;
+  background-color: #f3f5ef;
   border-radius: 10px;
   padding: 20px;
   margin-bottom: 30px;
 }
 .result-info p {
   font-size: 1.2rem;
-  color: #333;
+  color: #29352d;
   margin-bottom: 1rem;
 }
 #result-message {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #e86a33;
+  color: #52796f;
 }
 button {
-  background-color: #e86a33;
+  background-color: #52796f;
   color: white;
   border: none;
   border-radius: 10px;
@@ -134,7 +134,7 @@ button {
   transition: background-color 0.3s ease;
 }
 button:hover {
-  background-color: #d45b28;
+  background-color: #3f6650;
 }
 /* RESPONSIVE DESIGN */
 @media (max-width: 500px) {
